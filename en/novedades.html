@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1A2434">
 
-  <title>What&#x27;s new in 0.6.3 and 0.6.2 · IngeTrazo</title>
+  <title>What's new in 0.6.4 and 0.6.3 · IngeTrazo</title>
 
-  <meta name="description" content="What&#x27;s new in IngeTrazo 0.6.3 —groups and components, smoother dragging with the Rust engine, sheets, section box, terrain, BIM with IFC4.3 and MCP tools for AI assistants— and in 0.6.2, devoted to sheets and dimensioning.">
+  <meta name="description" content="What's new in IngeTrazo 0.6.4 —a topology engine in Rust several times faster, components dragged into the view, dynamic components, live arrays, point clouds, 360°, USD and five languages— with the BIM quantities of 0.6.4.1, and in 0.6.3, devoted to groups and components.">
 
   <link rel="canonical" href="https://ingetrazo.com/en/novedades">
   <link rel="alternate" hreflang="es" href="https://ingetrazo.com/novedades">
@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="https://ingetrazo.com/novedades">
 
   <meta property="og:site_name" content="IngeTrazo">
-  <meta property="og:title" content="What&#x27;s new in 0.6.3 and 0.6.2 · IngeTrazo">
-  <meta property="og:description" content="Groups and components, smoother dragging with the Rust engine, sheets, section box, terrain, BIM with IFC4.3 and MCP tools for AI assistants.">
+  <meta property="og:title" content="What's new in 0.6.4 and 0.6.3 · IngeTrazo">
+  <meta property="og:description" content="What's new in IngeTrazo 0.6.4 —a topology engine in Rust several times faster, components dragged into the view, dynamic components, live arrays, point clouds, 360°, USD and five languages— with the BIM quantities of 0.6.4.1, and in 0.6.3, devoted to groups and components.">
   <meta property="og:image" content="https://ingetrazo.com/images/og-banner.jpg">
   <meta property="og:url" content="https://ingetrazo.com/en/novedades">
   <meta property="og:type" content="website">
@@ -58,13 +58,13 @@
   </header>
 
   <!-- ============ NOVEDADES ============ -->
-  <!-- Generada desde el CHANGELOG (0.6.2.1) y el borrador de la 0.6.3; las
+  <!-- Generada desde el CHANGELOG (0.6.4.1) y el de la 0.6.3; las
        notas completas y los créditos van en los releases de GitHub. -->
   <section class="section bg-light nov-page">
     <div class="container">
       <div class="section-head">
         <h2>What's new in IngeTrazo</h2>
-        <p>The latest two releases: <strong>0.6.3</strong>, devoted to groups and components, and <strong>0.6.2</strong>, devoted to sheets and dimensioning. The full notes, with every change and its author, are in the <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">GitHub releases</a>.</p>
+        <p>The latest two releases: <strong>0.6.4</strong>, devoted to engine speed (with <strong>0.6.4.1</strong> and its BIM quantities), and <strong>0.6.3</strong>, devoted to groups and components. The full notes, with every change and its author, are in the <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">GitHub releases</a>.</p>
       </div>
       <p class="nov-cta nov-cta-top">
         <a class="btn btn-primary" href="/en/#descargar">Download IngeTrazo</a>
@@ -73,7 +73,96 @@
     </div>
   </section>
 
-  <section id="v063" class="section nov-release">
+  <section id="v064" class="section nov-release">
+    <div class="container">
+      <div class="section-head">
+        <h2>0.6.4 · A faster engine</h2>
+        <p>29 November 2026, with 0.6.4.1 the same day. More than 70 contributions from the community: thank you all.</p>
+      </div>
+      <div class="ej-grid nov-grid">
+        <article class="ej-card nov-card">
+          <h3>A faster engine, with Rust</h3>
+          <ul class="feat-list">
+            <li>The heaviest operations of the topology engine move to Rust, with a result <strong>identical</strong> to the Python engine's</li>
+            <li>A line on a 900-face grid: from 5.4 to <strong>0.4 s</strong></li>
+            <li>A circle on the lid of a 10,000-face model: from 19 s to <strong>~1 s</strong></li>
+            <li>A circle on a plate with 400 holes: from 6 to <strong>0.3 s</strong></li>
+            <li>Push/Pull on a 25,800-triangle terrain: from ~6 to <strong>~1.5 s</strong></li>
+            <li>Selecting, hiding and painting beside heavy components, without pauses</li>
+          </ul>
+          <p class="nov-note">Measured on Linux with our test models; on your machine and with your model the figures will differ.</p>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Groups and components</h3>
+          <ul class="feat-list">
+            <li><strong>Drag components into the view</strong> from the tree, My Library and «In model»</li>
+            <li><strong>Dynamic components</strong> with attributes and formulas</li>
+            <li><strong>Live arrays</strong>: the number of copies and the distance or angle can be changed later</li>
+            <li><strong>Definition name</strong> apart from each copy's own name</li>
+            <li><strong>The library offline</strong>: all 1510 models, about 185 MB, in the background</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Drawing and modelling</h3>
+          <ul class="feat-list">
+            <li><strong>Point clouds</strong> in LAS, PLY and XYZ, with snapping to their points</li>
+            <li><strong>Lasso Select</strong> and a <strong>drawing grid</strong> with Snap to Grid</li>
+            <li><strong>Soften Edges by angle</strong> and <strong>Weld Edges</strong></li>
+            <li>Model variables in calculations, for example <code>=width/2</code></li>
+            <li>Entity Info: radius of curves and circles, face and group materials, and the Soft, Hidden and Locked flags</li>
+            <li>Line types of your own on layers, and an easier section box</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>View and presentation</h3>
+          <ul class="feat-list">
+            <li><strong>360° image</strong> from 2K to 8K</li>
+            <li><strong>360° panorama backdrop</strong> (JPG, PNG or HDR) with rotation and exposure</li>
+            <li>Soft sun shadows, Styles as a sidebar tab</li>
+            <li>Crisp icons on 4K, with a choice of line colour and size</li>
+            <li>The ground reaches the horizon, with no white band under the sky</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Import, export and reports</h3>
+          <ul class="feat-list">
+            <li><strong>USD export</strong> (<code>.usdz</code> / <code>.usda</code>) with groups, components and materials</li>
+            <li><strong>Model report</strong>: areas, volumes and counts by layer, material and component, as CSV</li>
+            <li><code>.skp</code>: tag folders and colours, opacity, hidden objects and edge layers</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>BIM and IFC</h3>
+          <ul class="feat-list">
+            <li><strong>0.6.4.1 · Reliable quantities</strong>: a wall is measured on one side or along its axis, a slab whole however lines divide it, and beams, railings and piles along their own axis</li>
+            <li>A shape with no reliable measure shows «—» instead of a wrong number. These are the quantities IngePresupuestos reads</li>
+            <li><strong>IFC storeys</strong>: one building storey per storey the tags name</li>
+            <li><strong>Element status</strong>: new, existing or to demolish</li>
+            <li>IFC classes with their translated name in the BIM panel</li>
+          </ul>
+          <p class="nov-note">We keep improving the integration with <a href="https://ingepresupuestos.com" target="_blank" rel="noopener">IngePresupuestos</a>: an IngeTrazo model with its BIM tags gives the budget its quantities without measuring again by hand.</p>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>AI and automation</h3>
+          <ul class="feat-list">
+            <li><code>get_takeoff</code>: the takeoff of the BIM objects as JSON, with the same GlobalIds and quantities as the IFC</li>
+            <li>Undo what a script changed in sheets, scenes and layers</li>
+            <li>MCP in English, <code>--no_mcp_python</code> and a configurable timeout</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Languages and platforms</h3>
+          <ul class="feat-list">
+            <li><strong>Basque, Greek, Macedonian, Romanian and Serbian</strong></li>
+            <li>Korean reviewed: the 1343 strings added since the first translation</li>
+            <li><strong>macOS</strong>: the <code>.igz</code> picture in Finder and Quick Look, and pinch toward the pointer</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="v063" class="section bg-light nov-release">
     <div class="container">
       <div class="section-head">
         <h2>0.6.3 · Groups and components</h2>
@@ -163,55 +252,6 @@
             <li>Improved <strong>Extension Manager</strong> and a resource library with <code>.iglib</code> bundles</li>
             <li><strong>Turkish</strong> and <strong>Catalan</strong> in the interface, plus Vietnamese terms</li>
             <li><strong>Windows</strong>: <code>.igz</code> thumbnails in Explorer, recent files in the taskbar, and publishing on Winget</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="v062" class="section bg-light nov-release">
-    <div class="container">
-      <div class="section-head">
-        <h2>0.6.2 · Sheets and dimensioning</h2>
-        <p>14 November 2026, with the 0.6.2.1 fix released the same night.</p>
-      </div>
-      <div class="ej-grid nov-grid">
-        <article class="ej-card nov-card">
-          <h3>Sheets and dimensions</h3>
-          <ul class="feat-list">
-            <li><strong>Sheet dimensions</strong> that snap along edges, with the label below or flipped and offset from the text</li>
-            <li><strong>Cut weight and hatch per layer</strong>, on sheets, in DXF and in the 3D view</li>
-            <li><strong>Extensions draw on sheets too</strong>: the stationing of a road or a canal comes out as vectors</li>
-            <li>Export every sheet to PDF <strong>from the command line</strong>, with no window</li>
-            <li>The composer for a test plaza opens in <strong>2.5 s</strong> instead of 57 s</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Scenes, camera and video</h3>
-          <ul class="feat-list">
-            <li><strong>Scene transitions</strong>, Play, and exporting the walkthrough as video</li>
-            <li><strong>Scenes with folders and thumbnails</strong> in their own tab</li>
-            <li><strong>North tool</strong> and Camera ▸ Camera settings: focal length, sensor and lens shift</li>
-            <li><strong>Several viewports</strong>, each with its own style, projection and scene</li>
-            <li><strong>Align view</strong>: the camera faces the chosen face square on</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Interface and export</h3>
-          <ul class="feat-list">
-            <li><strong>Four new themes</strong> —Studio, Solarized, Campbell and Sand—, an improved Dark theme and thinner icons</li>
-            <li><strong>Export the view as layered SVG</strong>, with faces, textures and sun shadows</li>
-            <li><strong>Soft shadows</strong>, analytic guide circles and a “Face centre” snap</li>
-            <li><strong>Push/Pull several faces</strong> at once, each along its own normal</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Huge models</h3>
-          <ul class="feat-list">
-            <li>A 21,000-group model: first frame from 60 s to <strong>21 s</strong>, memory from 9 GB to <strong>5.4 GB</strong></li>
-            <li>A 1,035-object plaza exports its plan as SVG in <strong>17 s</strong> instead of 170</li>
-            <li>0.6.2.1: the sidebar no longer freezes the window with large models (from 12–22 s to a tenth of a second)</li>
-            <li>Dozens of fixes: Ctrl+S with extensions open, exact copies with Move+Ctrl, and the Mac crash when importing a <code>.skp</code> with scenes</li>
           </ul>
         </article>
       </div>

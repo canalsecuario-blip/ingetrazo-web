@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1A2434">
 
-  <title>Novidades 0.6.3 e 0.6.2 · IngeTrazo</title>
+  <title>Novidades 0.6.4 e 0.6.3 · IngeTrazo</title>
 
-  <meta name="description" content="O que há de novo no IngeTrazo 0.6.3 —grupos e componentes, arraste mais fluido com o motor Rust, pranchas, caixa de seção, terreno, BIM com IFC4.3 e ferramentas MCP para assistentes de IA— e na 0.6.2, dedicada às pranchas e às cotas.">
+  <meta name="description" content="O que há de novo no IngeTrazo 0.6.4 —motor de topologia em Rust várias vezes mais rápido, componentes arrastados para a vista, componentes dinâmicos, matrizes vivas, nuvens de pontos, 360°, USD e cinco idiomas— com os quantitativos BIM da 0.6.4.1, e na 0.6.3, dedicada aos grupos e componentes.">
 
   <link rel="canonical" href="https://ingetrazo.com/pt/novedades">
   <link rel="alternate" hreflang="es" href="https://ingetrazo.com/novedades">
@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="https://ingetrazo.com/novedades">
 
   <meta property="og:site_name" content="IngeTrazo">
-  <meta property="og:title" content="Novidades 0.6.3 e 0.6.2 · IngeTrazo">
-  <meta property="og:description" content="Grupos e componentes, arraste mais fluido com o motor Rust, pranchas, caixa de seção, terreno, BIM com IFC4.3 e ferramentas MCP para assistentes de IA.">
+  <meta property="og:title" content="Novidades 0.6.4 e 0.6.3 · IngeTrazo">
+  <meta property="og:description" content="O que há de novo no IngeTrazo 0.6.4 —motor de topologia em Rust várias vezes mais rápido, componentes arrastados para a vista, componentes dinâmicos, matrizes vivas, nuvens de pontos, 360°, USD e cinco idiomas— com os quantitativos BIM da 0.6.4.1, e na 0.6.3, dedicada aos grupos e componentes.">
   <meta property="og:image" content="https://ingetrazo.com/images/og-banner.jpg">
   <meta property="og:url" content="https://ingetrazo.com/pt/novedades">
   <meta property="og:type" content="website">
@@ -58,13 +58,13 @@
   </header>
 
   <!-- ============ NOVEDADES ============ -->
-  <!-- Generada desde el CHANGELOG (0.6.2.1) y el borrador de la 0.6.3; las
+  <!-- Generada desde el CHANGELOG (0.6.4.1) y el de la 0.6.3; las
        notas completas y los créditos van en los releases de GitHub. -->
   <section class="section bg-light nov-page">
     <div class="container">
       <div class="section-head">
         <h2>Novidades do IngeTrazo</h2>
-        <p>O que há de novo nas duas últimas versões: a <strong>0.6.3</strong>, dedicada aos grupos e componentes, e a <strong>0.6.2</strong>, dedicada às pranchas e às cotas. As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
+        <p>O que há de novo nas duas últimas versões: a <strong>0.6.4</strong>, dedicada à velocidade do motor (com a <strong>0.6.4.1</strong> e os seus quantitativos BIM), e a <strong>0.6.3</strong>, dedicada aos grupos e componentes. As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
       </div>
       <p class="nov-cta nov-cta-top">
         <a class="btn btn-primary" href="/pt/#descargar">Baixar o IngeTrazo</a>
@@ -73,7 +73,96 @@
     </div>
   </section>
 
-  <section id="v063" class="section nov-release">
+  <section id="v064" class="section nov-release">
+    <div class="container">
+      <div class="section-head">
+        <h2>0.6.4 · Motor mais rápido</h2>
+        <p>29 de novembro de 2026, com a 0.6.4.1 no mesmo dia. Mais de 70 contribuições da comunidade: obrigado a todas as pessoas que as fizeram.</p>
+      </div>
+      <div class="ej-grid nov-grid">
+        <article class="ej-card nov-card">
+          <h3>Motor mais rápido, com Rust</h3>
+          <ul class="feat-list">
+            <li>As operações mais pesadas do motor de topologia passam para Rust, com resultado <strong>idêntico</strong> ao do motor Python</li>
+            <li>Uma linha sobre uma grade de 900 faces: de 5,4 para <strong>0,4 s</strong></li>
+            <li>Um círculo sobre a tampa de um modelo de 10 000 faces: de 19 s para <strong>~1 s</strong></li>
+            <li>Um círculo sobre uma placa com 400 furos: de 6 para <strong>0,3 s</strong></li>
+            <li>Empurrar sobre um terreno de 25 800 triângulos: de ~6 para <strong>~1,5 s</strong></li>
+            <li>Selecionar, ocultar e pintar junto a componentes pesados, sem pausas</li>
+          </ul>
+          <p class="nov-note">Medido no Linux com os nossos modelos de teste; no seu computador e com o seu modelo os números serão outros.</p>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Grupos e componentes</h3>
+          <ul class="feat-list">
+            <li><strong>Arrastar componentes para a vista</strong> a partir da árvore, Minha biblioteca e «No modelo»</li>
+            <li><strong>Componentes dinâmicos</strong> com atributos e fórmulas</li>
+            <li><strong>Matrizes vivas</strong>: o número de cópias e a distância ou o ângulo mudam depois</li>
+            <li><strong>Nome da definição</strong> separado do nome de cada cópia</li>
+            <li><strong>A biblioteca offline</strong>: os 1510 modelos, cerca de 185 MB, em segundo plano</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Desenho e modelagem</h3>
+          <ul class="feat-list">
+            <li><strong>Nuvens de pontos</strong> LAS, PLY e XYZ, com ajuste aos seus pontos</li>
+            <li><strong>Seleção por laço</strong> e <strong>grade de desenho</strong> com Ajustar à grade</li>
+            <li><strong>Suavizar arestas por ângulo</strong> e <strong>Soldar arestas</strong></li>
+            <li>Variáveis do modelo nos cálculos, por exemplo <code>=largura/2</code></li>
+            <li>Informações da entidade: raio de curvas e círculos, materiais de face e de grupo, e Suave, Oculto e Bloqueado</li>
+            <li>Tipos de linha próprios nas camadas e caixa de corte mais cômoda</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Vista e apresentação</h3>
+          <ul class="feat-list">
+            <li><strong>Imagem 360°</strong> de 2K a 8K</li>
+            <li><strong>Fundo panorâmico 360°</strong> (JPG, PNG ou HDR) com rotação e exposição</li>
+            <li>Sombras suaves do sol, Estilos como aba lateral</li>
+            <li>Ícones nítidos em 4K, com cor e espessura de linha à escolha</li>
+            <li>O chão chega ao horizonte, sem faixa branca sob o céu</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Importar, exportar e relatórios</h3>
+          <ul class="feat-list">
+            <li><strong>Exportação USD</strong> (<code>.usdz</code> / <code>.usda</code>) com grupos, componentes e materiais</li>
+            <li><strong>Relatório do modelo</strong>: áreas, volumes e contagens por camada, material e componente, em CSV</li>
+            <li><code>.skp</code>: pastas e cores de etiquetas, opacidade, objetos ocultos e camadas das arestas</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>BIM e IFC</h3>
+          <ul class="feat-list">
+            <li><strong>0.6.4.1 · Quantitativos confiáveis</strong>: uma parede é medida por um lado ou pelo seu eixo, uma laje inteira mesmo dividida por linhas, e vigas, guarda-corpos e estacas ao longo do próprio eixo</li>
+            <li>Uma forma sem medida confiável mostra «—» em vez de um número errado. São os quantitativos que o IngePresupuestos lê</li>
+            <li><strong>Pavimentos IFC</strong>: um pavimento do edifício por cada pavimento que as etiquetas nomeiam</li>
+            <li><strong>Estado dos elementos</strong>: novo, existente ou a demolir</li>
+            <li>Classes IFC com o nome traduzido no painel BIM</li>
+          </ul>
+          <p class="nov-note">Continuamos melhorando a integração com o <a href="https://ingepresupuestos.com" target="_blank" rel="noopener">IngePresupuestos</a>: o modelo do IngeTrazo, com as suas etiquetas BIM, dá os quantitativos do orçamento sem medir de novo à mão.</p>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>IA e automação</h3>
+          <ul class="feat-list">
+            <li><code>get_takeoff</code>: o quantitativo dos objetos BIM em JSON, com os mesmos GlobalId e quantidades do IFC</li>
+            <li>Desfazer o que um script mudou em pranchas, cenas e camadas</li>
+            <li>MCP em inglês, <code>--no_mcp_python</code> e tempo de espera configurável</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Idiomas e plataformas</h3>
+          <ul class="feat-list">
+            <li><strong>Basco, grego, macedônio, romeno e sérvio</strong></li>
+            <li>Coreano revisado: as 1343 frases adicionadas desde a primeira tradução</li>
+            <li><strong>macOS</strong>: miniatura do <code>.igz</code> no Finder e no Quick Look, e pinça em direção ao ponteiro</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="v063" class="section bg-light nov-release">
     <div class="container">
       <div class="section-head">
         <h2>0.6.3 · Grupos e componentes</h2>
@@ -163,55 +252,6 @@
             <li><strong>Gerenciador de extensões</strong> melhorado e biblioteca de recursos com pacotes <code>.iglib</code></li>
             <li><strong>Turco</strong> e <strong>catalão</strong> na interface, e termos em vietnamita</li>
             <li><strong>Windows</strong>: miniatura do <code>.igz</code> no Explorador, arquivos recentes na barra de tarefas e publicação no Winget</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="v062" class="section bg-light nov-release">
-    <div class="container">
-      <div class="section-head">
-        <h2>0.6.2 · Pranchas e cotas</h2>
-        <p>14 de novembro de 2026, com a correção 0.6.2.1 lançada na mesma noite.</p>
-      </div>
-      <div class="ej-grid nov-grid">
-        <article class="ej-card nov-card">
-          <h3>Pranchas e cotas</h3>
-          <ul class="feat-list">
-            <li><strong>Cotas de prancha</strong> que se ajustam ao longo das arestas, com o texto embaixo ou invertido e afastado</li>
-            <li><strong>Espessura e hachura de corte por camada</strong>, nas pranchas, no DXF e na vista 3D</li>
-            <li><strong>As extensões desenham nas pranchas</strong>: o estaqueamento de uma estrada ou de um canal sai em vetorial</li>
-            <li>Exportar todas as pranchas para PDF <strong>pela linha de comando</strong>, sem janela</li>
-            <li>O compositor de uma praça de teste abre em <strong>2,5 s</strong> em vez de 57 s</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Cenas, câmera e vídeo</h3>
-          <ul class="feat-list">
-            <li><strong>Transições entre cenas</strong>, Reproduzir e exportar o percurso como vídeo</li>
-            <li><strong>Cenas com pastas e miniaturas</strong> numa aba própria</li>
-            <li><strong>Ferramenta Norte</strong> e Câmera ▸ Ajustes de câmera: distância focal, sensor e deslocamento da lente</li>
-            <li><strong>Várias vistas</strong>, cada uma com o seu estilo, projeção e cena</li>
-            <li><strong>Alinhar vista</strong>: a câmera olha de frente para a face escolhida</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Interface e exportação</h3>
-          <ul class="feat-list">
-            <li><strong>Quatro temas novos</strong> —Estúdio, Solarized, Campbell e Areia—, o tema Escuro melhorado e ícones mais finos</li>
-            <li><strong>Exportar a vista como SVG em camadas</strong>, com faces, texturas e sombras do sol</li>
-            <li><strong>Sombras suaves</strong>, círculos guia analíticos e o ajuste «Centro da face»</li>
-            <li><strong>Empurrar/Puxar várias faces</strong> de uma vez, cada uma pela sua normal</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Modelos enormes</h3>
-          <ul class="feat-list">
-            <li>Um modelo de 21.000 grupos: primeiro quadro de 60 s para <strong>21 s</strong> e memória de 9 GB para <strong>5,4 GB</strong></li>
-            <li>Uma praça de 1.035 objetos exporta a planta em SVG em <strong>17 s</strong> em vez de 170</li>
-            <li>0.6.2.1: a barra lateral já não congela a janela com modelos grandes (de 12–22 s para um décimo de segundo)</li>
-            <li>Dezenas de correções: Ctrl+S com extensões abertas, cópias exatas com Mover+Ctrl e o fechamento no Mac ao importar um <code>.skp</code> com cenas</li>
           </ul>
         </article>
       </div>

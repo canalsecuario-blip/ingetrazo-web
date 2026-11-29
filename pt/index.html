@@ -51,7 +51,7 @@
     "applicationCategory": "DesignApplication",
     "description": "Modelador 3D livre para arquitetura, engenharia civil e design 3D, com modelagem por empurrar/puxar que parece desenhar à mão e uma camada BIM opcional em desenvolvimento (classificação e exportação IFC). Inclui biblioteca de 1510 componentes e 427 texturas em tamanho real com as 213 cores RAL Classic, composição de pranchas com desenhos em escala exata e exportação para PDF, terreno de satélite em 3D, levantamentos fotogramétricos com drone, perfis longitudinais; abre arquivos .skp de todas as versões, e importa e exporta .dae, .obj, glTF e STL. Pode ser comandado por assistentes de IA via MCP, inclusive sem janela para automatizar. Código aberto sob GPL-3.0.",
     "url": "https://ingetrazo.com/pt/",
-    "softwareVersion": "0.6.3.3",
+    "softwareVersion": "0.6.4.1",
     "downloadUrl": "https://github.com/ingelibre/ingetrazo/releases/latest",
     "screenshot": "https://ingetrazo.com/images/screenshots/principal.jpeg",
     "image": "https://ingetrazo.com/images/logo.png",
@@ -172,7 +172,7 @@
 
   <!-- ============ AVISO DE NUEVA VERSIÓN ============ -->
   <div class="announce" id="announce">
-    <p><strong>Novo:</strong> IngeTrazo <span id="announce-version">v0.6.3.3</span> já disponível — <a href="/pt/novedades">veja as novidades →</a></p>
+    <p><strong>Novo:</strong> IngeTrazo <span id="announce-version">v0.6.4.1</span> já disponível — <a href="/pt/novedades">veja as novidades →</a></p>
     <button type="button" class="announce-close" aria-label="Fechar aviso">×</button>
   </div>
 
@@ -222,7 +222,7 @@
   <!-- ============ CIFRAS ============ -->
   <section class="stats" aria-label="IngeTrazo em números">
     <div class="container stats-row">
-        <div class="stat"><strong data-stat="downloads">120.400+</strong><span>downloads</span></div>
+        <div class="stat"><strong data-stat="downloads">135.300+</strong><span>downloads</span></div>
         <div class="stat"><strong data-stat="stars">150</strong><span>estrelas no GitHub</span></div>
         <div class="stat"><strong>1.510</strong><span>componentes</span></div>
         <div class="stat"><strong>PDF</strong><span>pranchas em escala</span></div>
@@ -231,48 +231,48 @@
     </div>
   </section>
 
-  <!-- ============ NOVEDADES 0.6.3 ============ -->
+  <!-- ============ NOVEDADES 0.6.4 ============ -->
   <section id="novedades" class="section bg-light reveal">
     <div class="container">
       <div class="section-head">
-        <h2>Novidades da 0.6.3</h2>
-        <p>Uma versão dedicada aos grupos e componentes, com o arraste muito mais fluido graças ao motor Rust, pranchas mais práticas, um BIM que continua crescendo e o IngeTrazo pronto para trabalhar com assistentes de IA. Mais de 30 pessoas contribuíram com código para esta versão.</p>
+        <h2>Novidades da 0.6.4</h2>
+        <p>Uma versão dedicada à <strong>velocidade do motor</strong>: as operações mais pesadas do motor de topologia passam para Rust, com o mesmo resultado, e desenhar e empurrar em modelos grandes fica várias vezes mais rápido. Chegam também componentes que se arrastam para a vista, componentes dinâmicos, matrizes vivas, nuvens de pontos, 360° e cinco idiomas novos, com mais de 70 contribuições da comunidade. A <strong>0.6.4.1</strong> traz quantitativos BIM confiáveis para o IngePresupuestos.</p>
       </div>
       <div class="ej-grid nov-grid">
         <article class="ej-card nov-card">
-          <h3>Grupos e componentes</h3>
-          <p>Você edita dentro de um grupo sem travadas, e o que muda num componente chega a todas as cópias. Arquivos <code>.skp</code> complexos são importados com seus componentes aninhados, e <strong>Minha biblioteca</strong> guarda suas próprias pastas de componentes.</p>
+          <h3>Motor mais rápido</h3>
+          <p>Uma linha sobre uma grade de 900 faces passa de 5,4 para 0,4 s, e um círculo sobre a tampa de um modelo de 10 000 faces, de 19 s para cerca de 1 s. O resultado é idêntico ao do motor Python, verificado com milhares de sequências de desenho aleatórias.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Arrastar sem esperar</h3>
-          <p>Mover, Girar e Escalar já não refazem o modelo a cada quadro: o motor Rust desenha o arraste e o modelo muda uma única vez, ao soltar. Numa cena de teste de 6.400 faces, de cerca de 320 ms para 1,3 a 3 ms por quadro.</p>
+          <h3>Componentes arrastando</h3>
+          <p>Arraste componentes para a vista a partir da árvore incluída, de Minha biblioteca ou de «No modelo». Os <strong>componentes dinâmicos</strong> têm atributos e fórmulas, e as <strong>matrizes vivas</strong> lembram como foram feitas para mudar depois o número de cópias e o espaçamento.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Pranchas</h3>
-          <p>Abas que se reordenam arrastando, um painel com a miniatura de cada prancha, legenda editável, índice de pranchas e fundo para a escala e o norte sobre uma ortofoto.</p>
+          <h3>Biblioteca offline</h3>
+          <p>«Baixar toda a biblioteca» traz os 1510 modelos (cerca de 185 MB) em segundo plano e retoma um download interrompido. A busca da bandeja Componentes também encontra os modelos da biblioteca online.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Caixa de seção e Terreno</h3>
-          <p>Recorte o modelo com uma caixa de seis faces, na vista e nas pranchas. <strong>Desenho ▸ Terreno</strong> cria, deforma, carimba e projeta terreno editável, inclusive a partir dos pontos topográficos de um DXF.</p>
+          <h3>Nuvens de pontos</h3>
+          <p>Importe varreduras LAS, PLY e XYZ para modelar por cima, com ajuste aos seus pontos.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Câmera a partir de foto e Cortar abertura</h3>
-          <p>Encontra a câmera que tirou uma foto para que o modelo coincida com ela. E uma janela ou porta abre o próprio vão na parede —mesmo que a parede seja um grupo— e o vão a acompanha quando você a move.</p>
+          <h3>Laço e grade</h3>
+          <p><strong>Seleção por laço</strong> à mão livre ou por cantos, e uma <strong>grade de desenho</strong> no chão (F7) com Ajustar à grade (F9).</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Um BIM que cresce</h3>
-          <p>A tabela BIM pesquisa, filtra por classe IFC, agrupa e soma quantitativos e volume. A exportação IFC4.3 está estável, e o IFC sai em coordenadas de mundo, com o norte do projeto e a localização.</p>
+          <h3>360°</h3>
+          <p>Exporte toda a vista ao redor da câmera, de 2K a 8K, e use um panorama 360° (JPG, PNG ou HDR) como fundo.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Para agentes de IA</h3>
-          <p>Ferramentas MCP com nome e com desfazer, <code>ingetrazo --server</code>, um modo sem janela para automatizar e gravação em JSON simples para controle de versões.</p>
+          <h3>USD e relatório do modelo</h3>
+          <p>Exporte para <code>.usdz</code> / <code>.usda</code> com grupos, componentes e materiais, e gere um relatório de áreas, volumes e contagens por camada, material e componente, em CSV.</p>
         </article>
         <article class="ej-card nov-card">
-          <h3>Turco e catalão</h3>
-          <p>Dois idiomas novos na interface, e termos em vietnamita. Obrigado a quem os traduziu.</p>
+          <h3>Quantitativos BIM confiáveis</h3>
+          <p>Na 0.6.4.1, uma parede é medida por um lado ou pelo seu eixo, uma laje inteira mesmo dividida por linhas, e vigas, guarda-corpos e estacas ao longo do próprio eixo. Além disso, pavimentos IFC e estado dos elementos (novo, existente, a demolir). É mais um passo na integração com o <a href="https://ingepresupuestos.com" target="_blank" rel="noopener">IngePresupuestos</a>, que continuamos melhorando.</p>
         </article>
       </div>
-      <p class="nov-cta"><a class="btn btn-primary" href="/pt/novedades">Todas as novidades da 0.6.2 e da 0.6.3 →</a></p>
+      <p class="nov-cta"><a class="btn btn-primary" href="/pt/novedades">Todas as novidades da 0.6.4 e da 0.6.3 →</a></p>
     </div>
   </section>
 
@@ -646,7 +646,7 @@ class Ola(Tool):
   <section id="descargar" class="download-section">
     <div class="container">
       <h2>Baixe o IngeTrazo</h2>
-      <p class="download-sub">Versão <span id="dl-version">0.6.3.3</span> — <span id="dl-date">novembro de 2026</span>.</p>
+      <p class="download-sub">Versão <span id="dl-version">0.6.4.1</span> — <span id="dl-date">novembro de 2026</span>.</p>
       <div class="dl-primary" id="dl-primary" hidden>
         <a class="btn btn-primary btn-lg" id="dl-primary-btn" href="#descargar"></a>
         <p class="dl-primary-sub" id="dl-primary-sub"></p>
@@ -714,9 +714,9 @@ flatpak run com.ingetrazo.IngeTrazo</code>
             <div class="dl-panel" role="tabpanel" data-panel="appimage" hidden>
               <p>Não instala nada: dê permissão de execução e abra (ou clique duas vezes no seu gerenciador de arquivos).</p>
               <div class="dl-code" id="dl-code-appimage">
-                <code>chmod +x IngeTrazo-0.6.3.3-x86_64.AppImage
-./IngeTrazo-0.6.3.3-x86_64.AppImage</code>
-                <button class="dl-code-copy" type="button" data-copy="chmod +x IngeTrazo-0.6.3.3-x86_64.AppImage && ./IngeTrazo-0.6.3.3-x86_64.AppImage">Copiar</button>
+                <code>chmod +x IngeTrazo-0.6.4.1-x86_64.AppImage
+./IngeTrazo-0.6.4.1-x86_64.AppImage</code>
+                <button class="dl-code-copy" type="button" data-copy="chmod +x IngeTrazo-0.6.4.1-x86_64.AppImage && ./IngeTrazo-0.6.4.1-x86_64.AppImage">Copiar</button>
               </div>
               <p class="dl-panel-small">Precisa de FUSE, que quase todas as distros trazem. Se a sua não traz, use o tar.gz.</p>
             </div>
@@ -724,9 +724,9 @@ flatpak run com.ingetrazo.IngeTrazo</code>
             <div class="dl-panel" role="tabpanel" data-panel="tarball" hidden>
               <p>Para distros sem FUSE, ou para instalar em <code>/opt</code>: descompacte e execute.</p>
               <div class="dl-code" id="dl-code-tarball">
-                <code>tar -xzf IngeTrazo-0.6.3.3-linux-x86_64.tar.gz
-IngeTrazo-0.6.3.3/ingetrazo</code>
-                <button class="dl-code-copy" type="button" data-copy="tar -xzf IngeTrazo-0.6.3.3-linux-x86_64.tar.gz && IngeTrazo-0.6.3.3/ingetrazo">Copiar</button>
+                <code>tar -xzf IngeTrazo-0.6.4.1-linux-x86_64.tar.gz
+IngeTrazo-0.6.4.1/ingetrazo</code>
+                <button class="dl-code-copy" type="button" data-copy="tar -xzf IngeTrazo-0.6.4.1-linux-x86_64.tar.gz && IngeTrazo-0.6.4.1/ingetrazo">Copiar</button>
               </div>
               <p class="dl-panel-small">Traz o mesmo que o AppImage: Python, Qt e o leitor de .skp vão dentro.</p>
             </div>
