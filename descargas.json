@@ -181,7 +181,7 @@
     "601648219": {
       "release": "v0.5.7",
       "nombre": "ingetrazo-setup-v0.5.7.exe",
-      "descargas": 12933
+      "descargas": 12935
     },
     "601648216": {
       "release": "v0.5.7",
@@ -296,7 +296,7 @@
     "634004678": {
       "release": "v0.5.8",
       "nombre": "IngeTrazo-0.5.8-x86_64.AppImage",
-      "descargas": 1169
+      "descargas": 1170
     },
     "634004694": {
       "release": "v0.5.8",
@@ -336,7 +336,7 @@
     "635297056": {
       "release": "v0.5.8",
       "nombre": "ingetrazo-setup-v0.5.8.exe",
-      "descargas": 9842
+      "descargas": 9844
     },
     "635297247": {
       "release": "v0.5.8",
@@ -381,7 +381,7 @@
     "657025620": {
       "release": "v0.5.9",
       "nombre": "ingetrazo-setup-v0.5.9.exe",
-      "descargas": 9037
+      "descargas": 9038
     },
     "657025621": {
       "release": "v0.5.9",
@@ -516,7 +516,7 @@
     "683543767": {
       "release": "v0.5.11",
       "nombre": "ingetrazo-setup-v0.5.11.exe",
-      "descargas": 5381
+      "descargas": 5382
     },
     "683543766": {
       "release": "v0.5.11",
@@ -536,17 +536,17 @@
     "698402843": {
       "release": "v0.6.0",
       "nombre": "IngeTrazo-0.6.0-macos-arm64.dmg",
-      "descargas": 1382
+      "descargas": 1384
     },
     "698411693": {
       "release": "v0.6.0",
       "nombre": "IngeTrazo-0.6.0-macos-x86_64.dmg",
-      "descargas": 233
+      "descargas": 234
     },
     "698506803": {
       "release": "v0.6.0",
       "nombre": "IngeTrazo-0.6.0-x86_64.AppImage",
-      "descargas": 746
+      "descargas": 747
     },
     "698416280": {
       "release": "v0.6.0",
@@ -561,7 +561,7 @@
     "698408436": {
       "release": "v0.6.0",
       "nombre": "ingetrazo-setup-v0.6.0.exe",
-      "descargas": 7325
+      "descargas": 7327
     },
     "698408437": {
       "release": "v0.6.0",
@@ -606,7 +606,7 @@
     "725134026": {
       "release": "v0.6.1",
       "nombre": "ingetrazo-setup-v0.6.1.exe",
-      "descargas": 6665
+      "descargas": 6666
     },
     "725134025": {
       "release": "v0.6.1",
@@ -671,7 +671,7 @@
     "749619019": {
       "release": "v0.6.2.1",
       "nombre": "IngeTrazo-0.6.2.1-macos-arm64.dmg",
-      "descargas": 1312
+      "descargas": 1313
     },
     "749624293": {
       "release": "v0.6.2.1",
@@ -786,7 +786,7 @@
     "781330379": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-setup-v0.6.3.1.exe",
-      "descargas": 725
+      "descargas": 727
     },
     "781330384": {
       "release": "v0.6.3.1",
@@ -836,7 +836,7 @@
     "783104629": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1313
+      "descargas": 1314
     },
     "783102402": {
       "release": "v0.6.3.2",
@@ -861,7 +861,7 @@
     "797971586": {
       "release": "v0.6.3.3",
       "nombre": "IngeTrazo-0.6.3.3-x86_64.AppImage",
-      "descargas": 349
+      "descargas": 350
     },
     "797678221": {
       "release": "v0.6.3.3",
@@ -876,7 +876,7 @@
     "797674539": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-setup-v0.6.3.3.exe",
-      "descargas": 2542
+      "descargas": 2546
     },
     "797674538": {
       "release": "v0.6.3.3",
@@ -921,7 +921,7 @@
     "807105944": {
       "release": "v0.6.4.1",
       "nombre": "ingetrazo-setup-v0.6.4.1.exe",
-      "descargas": 280
+      "descargas": 283
     },
     "807105946": {
       "release": "v0.6.4.1",
@@ -951,7 +951,7 @@
     "806993638": {
       "release": "v0.6.4",
       "nombre": "ingetrazo-setup-v0.6.4.exe",
-      "descargas": 40
+      "descargas": 41
     },
     "806993637": {
       "release": "v0.6.4",
@@ -966,51 +966,51 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 116
+      "descargas": 141
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 412
+      "descargas": 551
     },
     "808024430": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-x86_64.dmg",
-      "descargas": 80
+      "descargas": 106
     },
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 303
+      "descargas": 372
     },
     "808015719": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.flatpak",
-      "descargas": 225
+      "descargas": 293
     },
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 51
+      "descargas": 67
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 2376
+      "descargas": 3259
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 527
+      "descargas": 714
     },
     "808009725": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo_0.6.4.2_amd64.snap",
-      "descargas": 16
+      "descargas": 21
     }
   },
   "retiradas": 7659,
-  "publicadas": 133122,
-  "total": 140781,
-  "actualizado": "2026-12-01T02:25Z"
+  "publicadas": 134567,
+  "total": 142226,
+  "actualizado": "2026-12-01T21:22Z"
 }
