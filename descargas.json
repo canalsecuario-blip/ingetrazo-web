@@ -821,7 +821,7 @@
     "783108488": {
       "release": "v0.6.3.2",
       "nombre": "IngeTrazo-0.6.3.2-x86_64.flatpak",
-      "descargas": 434
+      "descargas": 435
     },
     "783140748": {
       "release": "v0.6.3.2",
@@ -941,7 +941,7 @@
     "807014657": {
       "release": "v0.6.4",
       "nombre": "IngeTrazo-0.6.4-macos-x86_64.dmg",
-      "descargas": 8
+      "descargas": 9
     },
     "807013330": {
       "release": "v0.6.4",
@@ -966,51 +966,51 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 264
+      "descargas": 273
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 958
+      "descargas": 988
     },
     "808024430": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-x86_64.dmg",
-      "descargas": 187
+      "descargas": 193
     },
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 583
+      "descargas": 593
     },
     "808015719": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.flatpak",
-      "descargas": 520
+      "descargas": 535
     },
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 120
+      "descargas": 129
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 5831
+      "descargas": 5965
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1232
+      "descargas": 1269
     },
     "808009725": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo_0.6.4.2_amd64.snap",
-      "descargas": 51
+      "descargas": 53
     }
   },
   "retiradas": 7659,
-  "publicadas": 139049,
-  "total": 146708,
-  "actualizado": "2026-12-04T19:44Z"
+  "publicadas": 139303,
+  "total": 146962,
+  "actualizado": "2026-12-05T02:29Z"
 }
