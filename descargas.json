@@ -821,7 +821,7 @@
     "783108488": {
       "release": "v0.6.3.2",
       "nombre": "IngeTrazo-0.6.3.2-x86_64.flatpak",
-      "descargas": 436
+      "descargas": 437
     },
     "783140748": {
       "release": "v0.6.3.2",
@@ -856,7 +856,7 @@
     "797992067": {
       "release": "v0.6.3.3",
       "nombre": "IngeTrazo-0.6.3.3-macos-x86_64.dmg",
-      "descargas": 79
+      "descargas": 80
     },
     "797971586": {
       "release": "v0.6.3.3",
@@ -966,51 +966,51 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 313
+      "descargas": 322
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 1065
+      "descargas": 1084
     },
     "808024430": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-x86_64.dmg",
-      "descargas": 198
+      "descargas": 203
     },
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 636
+      "descargas": 649
     },
     "808015719": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.flatpak",
-      "descargas": 593
+      "descargas": 610
     },
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 144
+      "descargas": 149
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 6414
+      "descargas": 6550
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1398
+      "descargas": 1430
     },
     "808009725": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo_0.6.4.2_amd64.snap",
-      "descargas": 55
+      "descargas": 56
     }
   },
   "retiradas": 7659,
-  "publicadas": 140220,
-  "total": 147879,
-  "actualizado": "2026-12-05T20:37Z"
+  "publicadas": 140459,
+  "total": 148118,
+  "actualizado": "2026-12-06T02:23Z"
 }
