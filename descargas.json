@@ -46,7 +46,7 @@
     "591561074": {
       "release": "v0.5.4",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 99
+      "descargas": 100
     },
     "589780204": {
       "release": "v0.5.3",
@@ -336,7 +336,7 @@
     "635297056": {
       "release": "v0.5.8",
       "nombre": "ingetrazo-setup-v0.5.8.exe",
-      "descargas": 9859
+      "descargas": 9860
     },
     "635297247": {
       "release": "v0.5.8",
@@ -561,7 +561,7 @@
     "698408436": {
       "release": "v0.6.0",
       "nombre": "ingetrazo-setup-v0.6.0.exe",
-      "descargas": 7337
+      "descargas": 7338
     },
     "698408437": {
       "release": "v0.6.0",
@@ -591,7 +591,7 @@
     "725185334": {
       "release": "v0.6.1",
       "nombre": "IngeTrazo-0.6.1-x86_64.AppImage",
-      "descargas": 669
+      "descargas": 670
     },
     "725138658": {
       "release": "v0.6.1",
@@ -611,7 +611,7 @@
     "725134025": {
       "release": "v0.6.1",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1403
+      "descargas": 1404
     },
     "725137634": {
       "release": "v0.6.1",
@@ -676,7 +676,7 @@
     "749624293": {
       "release": "v0.6.2.1",
       "nombre": "IngeTrazo-0.6.2.1-macos-x86_64.dmg",
-      "descargas": 244
+      "descargas": 245
     },
     "749686076": {
       "release": "v0.6.2.1",
@@ -786,7 +786,7 @@
     "781330379": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-setup-v0.6.3.1.exe",
-      "descargas": 733
+      "descargas": 734
     },
     "781330384": {
       "release": "v0.6.3.1",
@@ -811,7 +811,7 @@
     "783117812": {
       "release": "v0.6.3.2",
       "nombre": "IngeTrazo-0.6.3.2-macos-x86_64.dmg",
-      "descargas": 158
+      "descargas": 159
     },
     "783140750": {
       "release": "v0.6.3.2",
@@ -831,7 +831,7 @@
     "783104626": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-setup-v0.6.3.2.exe",
-      "descargas": 5229
+      "descargas": 5230
     },
     "783104629": {
       "release": "v0.6.3.2",
@@ -856,7 +856,7 @@
     "797992067": {
       "release": "v0.6.3.3",
       "nombre": "IngeTrazo-0.6.3.3-macos-x86_64.dmg",
-      "descargas": 80
+      "descargas": 81
     },
     "797971586": {
       "release": "v0.6.3.3",
@@ -906,7 +906,7 @@
     "807825723": {
       "release": "v0.6.4.1",
       "nombre": "IngeTrazo-0.6.4.1-x86_64.AppImage",
-      "descargas": 27
+      "descargas": 28
     },
     "807110433": {
       "release": "v0.6.4.1",
@@ -956,7 +956,7 @@
     "806993637": {
       "release": "v0.6.4",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 22
+      "descargas": 23
     },
     "807000031": {
       "release": "v0.6.4",
@@ -966,51 +966,51 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 333
+      "descargas": 351
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 1112
+      "descargas": 1162
     },
     "808024430": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-x86_64.dmg",
-      "descargas": 205
+      "descargas": 214
     },
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 670
+      "descargas": 698
     },
     "808015719": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.flatpak",
-      "descargas": 630
+      "descargas": 663
     },
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 153
+      "descargas": 159
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 6754
+      "descargas": 6987
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1480
+      "descargas": 1523
     },
     "808009725": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo_0.6.4.2_amd64.snap",
-      "descargas": 57
+      "descargas": 58
     }
   },
   "retiradas": 7659,
-  "publicadas": 140813,
-  "total": 148472,
-  "actualizado": "2026-12-06T12:05Z"
+  "publicadas": 141246,
+  "total": 148905,
+  "actualizado": "2026-12-06T20:38Z"
 }
