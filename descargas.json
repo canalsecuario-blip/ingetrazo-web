@@ -161,7 +161,7 @@
     "601646580": {
       "release": "v0.5.7",
       "nombre": "IngeTrazo-0.5.7-macos-arm64.dmg",
-      "descargas": 3268
+      "descargas": 3269
     },
     "601669858": {
       "release": "v0.5.7",
@@ -181,7 +181,7 @@
     "601648219": {
       "release": "v0.5.7",
       "nombre": "ingetrazo-setup-v0.5.7.exe",
-      "descargas": 12963
+      "descargas": 12965
     },
     "601648216": {
       "release": "v0.5.7",
@@ -286,7 +286,7 @@
     "633935247": {
       "release": "v0.5.8",
       "nombre": "IngeTrazo-0.5.8-macos-arm64.dmg",
-      "descargas": 2089
+      "descargas": 2090
     },
     "633945345": {
       "release": "v0.5.8",
@@ -336,12 +336,12 @@
     "635297056": {
       "release": "v0.5.8",
       "nombre": "ingetrazo-setup-v0.5.8.exe",
-      "descargas": 9887
+      "descargas": 9891
     },
     "635297247": {
       "release": "v0.5.8",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1967
+      "descargas": 1968
     },
     "653490007": {
       "release": "prueba-spacemouse-1",
@@ -381,7 +381,7 @@
     "657025620": {
       "release": "v0.5.9",
       "nombre": "ingetrazo-setup-v0.5.9.exe",
-      "descargas": 9057
+      "descargas": 9058
     },
     "657025621": {
       "release": "v0.5.9",
@@ -431,7 +431,7 @@
     "679399237": {
       "release": "v0.5.10",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 131
+      "descargas": 132
     },
     "679407870": {
       "release": "v0.5.10",
@@ -471,7 +471,7 @@
     "680248043": {
       "release": "v0.5.10.1",
       "nombre": "ingetrazo-setup-v0.5.10.1.exe",
-      "descargas": 1350
+      "descargas": 1351
     },
     "680248041": {
       "release": "v0.5.10.1",
@@ -491,7 +491,7 @@
     "683541877": {
       "release": "v0.5.11",
       "nombre": "IngeTrazo-0.5.11-macos-arm64.dmg",
-      "descargas": 906
+      "descargas": 907
     },
     "683555717": {
       "release": "v0.5.11",
@@ -516,7 +516,7 @@
     "683543767": {
       "release": "v0.5.11",
       "nombre": "ingetrazo-setup-v0.5.11.exe",
-      "descargas": 5404
+      "descargas": 5405
     },
     "683543766": {
       "release": "v0.5.11",
@@ -536,7 +536,7 @@
     "698402843": {
       "release": "v0.6.0",
       "nombre": "IngeTrazo-0.6.0-macos-arm64.dmg",
-      "descargas": 1386
+      "descargas": 1387
     },
     "698411693": {
       "release": "v0.6.0",
@@ -561,7 +561,7 @@
     "698408436": {
       "release": "v0.6.0",
       "nombre": "ingetrazo-setup-v0.6.0.exe",
-      "descargas": 7354
+      "descargas": 7355
     },
     "698408437": {
       "release": "v0.6.0",
@@ -696,7 +696,7 @@
     "749621122": {
       "release": "v0.6.2.1",
       "nombre": "ingetrazo-setup-v0.6.2.1.exe",
-      "descargas": 7887
+      "descargas": 7888
     },
     "749621126": {
       "release": "v0.6.2.1",
@@ -741,7 +741,7 @@
     "780658739": {
       "release": "v0.6.3",
       "nombre": "ingetrazo-setup-v0.6.3.exe",
-      "descargas": 287
+      "descargas": 288
     },
     "780658738": {
       "release": "v0.6.3",
@@ -786,7 +786,7 @@
     "781330379": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-setup-v0.6.3.1.exe",
-      "descargas": 745
+      "descargas": 746
     },
     "781330384": {
       "release": "v0.6.3.1",
@@ -806,7 +806,7 @@
     "783129813": {
       "release": "v0.6.3.2",
       "nombre": "IngeTrazo-0.6.3.2-macos-arm64.dmg",
-      "descargas": 737
+      "descargas": 738
     },
     "783117812": {
       "release": "v0.6.3.2",
@@ -831,7 +831,7 @@
     "783104626": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-setup-v0.6.3.2.exe",
-      "descargas": 5233
+      "descargas": 5234
     },
     "783104629": {
       "release": "v0.6.3.2",
@@ -851,7 +851,7 @@
     "797665951": {
       "release": "v0.6.3.3",
       "nombre": "IngeTrazo-0.6.3.3-macos-arm64.dmg",
-      "descargas": 445
+      "descargas": 446
     },
     "797992067": {
       "release": "v0.6.3.3",
@@ -921,7 +921,7 @@
     "807105944": {
       "release": "v0.6.4.1",
       "nombre": "ingetrazo-setup-v0.6.4.1.exe",
-      "descargas": 318
+      "descargas": 320
     },
     "807105946": {
       "release": "v0.6.4.1",
@@ -966,12 +966,12 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 466
+      "descargas": 468
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 1518
+      "descargas": 1519
     },
     "808024430": {
       "release": "v0.6.4.2",
@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1961
+      "descargas": 1979
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1011,47 +1011,47 @@
     "858284228": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-linux-x86_64.tar.gz",
-      "descargas": 286
+      "descargas": 304
     },
     "858159505": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-macos-arm64.dmg",
-      "descargas": 912
+      "descargas": 1001
     },
     "858166307": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-macos-x86_64.dmg",
-      "descargas": 224
+      "descargas": 234
     },
     "858284222": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-x86_64.AppImage",
-      "descargas": 577
+      "descargas": 637
     },
     "858159202": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-x86_64.flatpak",
-      "descargas": 487
+      "descargas": 540
     },
     "858284669": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 120
+      "descargas": 133
     },
     "858157448": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-setup-v0.6.5.1.exe",
-      "descargas": 5158
+      "descargas": 5658
     },
     "858157446": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1157
+      "descargas": 1261
     },
     "858152887": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo_0.6.5.1_amd64.snap",
-      "descargas": 35
+      "descargas": 36
     },
     "857949437": {
       "release": "v0.6.5",
@@ -1100,7 +1100,7 @@
     }
   },
   "retiradas": 7659,
-  "publicadas": 153969,
-  "total": 161628,
-  "actualizado": "2026-12-15T14:03Z"
+  "publicadas": 154862,
+  "total": 162521,
+  "actualizado": "2026-12-16T07:00Z"
 }
