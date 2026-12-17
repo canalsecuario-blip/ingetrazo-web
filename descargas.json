@@ -746,7 +746,7 @@
     "780658738": {
       "release": "v0.6.3",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 101
+      "descargas": 103
     },
     "780665835": {
       "release": "v0.6.3",
@@ -876,7 +876,7 @@
     "797674539": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-setup-v0.6.3.3.exe",
-      "descargas": 2575
+      "descargas": 2576
     },
     "797674538": {
       "release": "v0.6.3.3",
@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2003
+      "descargas": 2005
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1011,47 +1011,47 @@
     "858284228": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-linux-x86_64.tar.gz",
-      "descargas": 353
+      "descargas": 356
     },
     "858159505": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-macos-arm64.dmg",
-      "descargas": 1158
+      "descargas": 1173
     },
     "858166307": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-macos-x86_64.dmg",
-      "descargas": 259
+      "descargas": 260
     },
     "858284222": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-x86_64.AppImage",
-      "descargas": 724
+      "descargas": 736
     },
     "858159202": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-x86_64.flatpak",
-      "descargas": 635
+      "descargas": 649
     },
     "858284669": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 151
+      "descargas": 152
     },
     "858157448": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-setup-v0.6.5.1.exe",
-      "descargas": 6806
+      "descargas": 6883
     },
     "858157446": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1506
+      "descargas": 1524
     },
     "858152887": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo_0.6.5.1_amd64.snap",
-      "descargas": 43
+      "descargas": 44
     },
     "857949437": {
       "release": "v0.6.5",
@@ -1100,7 +1100,7 @@
     }
   },
   "retiradas": 7659,
-  "publicadas": 156752,
-  "total": 164411,
-  "actualizado": "2026-12-17T19:05Z"
+  "publicadas": 156899,
+  "total": 164558,
+  "actualizado": "2026-12-17T22:51Z"
 }
