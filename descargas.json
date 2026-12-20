@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2032
+      "descargas": 2038
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1046,7 +1046,7 @@
     "858157446": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1666
+      "descargas": 1667
     },
     "858152887": {
       "release": "v0.6.5.1",
@@ -1106,47 +1106,47 @@
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 125
+      "descargas": 131
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 97
+      "descargas": 98
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 294
+      "descargas": 310
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 223
+      "descargas": 233
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 65
+      "descargas": 70
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 2166
+      "descargas": 2280
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 520
+      "descargas": 547
     },
     "901699517": {
       "release": "v0.6.6",
       "nombre": "ingetrazo_0.6.6_amd64.snap",
-      "descargas": 21
+      "descargas": 22
     },
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 66
+      "descargas": 70
     },
     "901939236": {
       "release": "v0.6.6",
@@ -1156,11 +1156,11 @@
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 351
+      "descargas": 365
     }
   },
   "retiradas": 7659,
-  "publicadas": 161664,
-  "total": 169323,
-  "actualizado": "2026-12-20T18:32Z"
+  "publicadas": 161869,
+  "total": 169528,
+  "actualizado": "2026-12-20T22:30Z"
 }
