@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2038
+      "descargas": 2041
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1106,37 +1106,37 @@
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 131
+      "descargas": 138
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 98
+      "descargas": 100
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 310
+      "descargas": 322
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 233
+      "descargas": 242
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 70
+      "descargas": 72
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 2280
+      "descargas": 2409
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 547
+      "descargas": 588
     },
     "901699517": {
       "release": "v0.6.6",
@@ -1146,21 +1146,21 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 70
+      "descargas": 72
     },
     "901939236": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-aarch64.tar.gz",
-      "descargas": 19
+      "descargas": 20
     },
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 365
+      "descargas": 382
     }
   },
   "retiradas": 7659,
-  "publicadas": 161869,
-  "total": 169528,
-  "actualizado": "2026-12-20T22:30Z"
+  "publicadas": 162094,
+  "total": 169753,
+  "actualizado": "2026-12-21T02:16Z"
 }
