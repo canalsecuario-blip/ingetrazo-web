@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2137
+      "descargas": 2139
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1101,42 +1101,42 @@
     "901756880": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.flatpak",
-      "descargas": 65
+      "descargas": 66
     },
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 347
+      "descargas": 352
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 205
+      "descargas": 206
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 717
+      "descargas": 724
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 725
+      "descargas": 735
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 172
+      "descargas": 177
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 6193
+      "descargas": 6259
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1455
+      "descargas": 1468
     },
     "901699517": {
       "release": "v0.6.6",
@@ -1146,7 +1146,7 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 204
+      "descargas": 206
     },
     "901939236": {
       "release": "v0.6.6",
@@ -1156,11 +1156,11 @@
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 1007
+      "descargas": 1019
     }
   },
   "retiradas": 7659,
-  "publicadas": 169203,
-  "total": 176862,
-  "actualizado": "2026-12-27T22:55Z"
+  "publicadas": 169327,
+  "total": 176986,
+  "actualizado": "2026-12-28T02:54Z"
 }
