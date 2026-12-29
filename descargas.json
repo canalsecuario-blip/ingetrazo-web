@@ -156,7 +156,7 @@
     "601669854": {
       "release": "v0.5.7",
       "nombre": "IngeTrazo-0.5.7-linux-x86_64.tar.gz",
-      "descargas": 477
+      "descargas": 478
     },
     "601646580": {
       "release": "v0.5.7",
@@ -561,7 +561,7 @@
     "698408436": {
       "release": "v0.6.0",
       "nombre": "ingetrazo-setup-v0.6.0.exe",
-      "descargas": 7366
+      "descargas": 7367
     },
     "698408437": {
       "release": "v0.6.0",
@@ -736,17 +736,17 @@
     "781019755": {
       "release": "v0.6.3",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 12
+      "descargas": 13
     },
     "780658739": {
       "release": "v0.6.3",
       "nombre": "ingetrazo-setup-v0.6.3.exe",
-      "descargas": 290
+      "descargas": 291
     },
     "780658738": {
       "release": "v0.6.3",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 104
+      "descargas": 105
     },
     "780665835": {
       "release": "v0.6.3",
@@ -786,12 +786,12 @@
     "781330379": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-setup-v0.6.3.1.exe",
-      "descargas": 757
+      "descargas": 758
     },
     "781330384": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 205
+      "descargas": 206
     },
     "781350367": {
       "release": "v0.6.3.1",
@@ -826,17 +826,17 @@
     "783140748": {
       "release": "v0.6.3.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 112
+      "descargas": 113
     },
     "783104626": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-setup-v0.6.3.2.exe",
-      "descargas": 5238
+      "descargas": 5239
     },
     "783104629": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1321
+      "descargas": 1323
     },
     "783102402": {
       "release": "v0.6.3.2",
@@ -871,17 +871,17 @@
     "797971571": {
       "release": "v0.6.3.3",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 60
+      "descargas": 61
     },
     "797674539": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-setup-v0.6.3.3.exe",
-      "descargas": 2601
+      "descargas": 2602
     },
     "797674538": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 647
+      "descargas": 649
     },
     "797673062": {
       "release": "v0.6.3.3",
@@ -921,7 +921,7 @@
     "807105944": {
       "release": "v0.6.4.1",
       "nombre": "ingetrazo-setup-v0.6.4.1.exe",
-      "descargas": 338
+      "descargas": 339
     },
     "807105946": {
       "release": "v0.6.4.1",
@@ -951,7 +951,7 @@
     "806993638": {
       "release": "v0.6.4",
       "nombre": "ingetrazo-setup-v0.6.4.exe",
-      "descargas": 49
+      "descargas": 50
     },
     "806993637": {
       "release": "v0.6.4",
@@ -996,12 +996,12 @@
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 8991
+      "descargas": 8992
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2147
+      "descargas": 2152
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1036,12 +1036,12 @@
     "858284669": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 168
+      "descargas": 169
     },
     "858157448": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo-setup-v0.6.5.1.exe",
-      "descargas": 7283
+      "descargas": 7284
     },
     "858157446": {
       "release": "v0.6.5.1",
@@ -1051,7 +1051,7 @@
     "858152887": {
       "release": "v0.6.5.1",
       "nombre": "ingetrazo_0.6.5.1_amd64.snap",
-      "descargas": 46
+      "descargas": 47
     },
     "857949437": {
       "release": "v0.6.5",
@@ -1081,12 +1081,12 @@
     "857949927": {
       "release": "v0.6.5",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 14
+      "descargas": 15
     },
     "857835622": {
       "release": "v0.6.5",
       "nombre": "ingetrazo-setup-v0.6.5.exe",
-      "descargas": 60
+      "descargas": 61
     },
     "857835647": {
       "release": "v0.6.5",
@@ -1101,52 +1101,52 @@
     "901756880": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.flatpak",
-      "descargas": 72
+      "descargas": 73
     },
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 389
+      "descargas": 394
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 229
+      "descargas": 238
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 777
+      "descargas": 784
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 784
+      "descargas": 790
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 192
+      "descargas": 195
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 6707
+      "descargas": 6823
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1553
+      "descargas": 1575
     },
     "901699517": {
       "release": "v0.6.6",
       "nombre": "ingetrazo_0.6.6_amd64.snap",
-      "descargas": 41
+      "descargas": 42
     },
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 220
+      "descargas": 222
     },
     "901939236": {
       "release": "v0.6.6",
@@ -1156,11 +1156,11 @@
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 1120
+      "descargas": 1135
     }
   },
   "retiradas": 7659,
-  "publicadas": 170279,
-  "total": 177938,
-  "actualizado": "2026-12-28T22:36Z"
+  "publicadas": 170494,
+  "total": 178153,
+  "actualizado": "2026-12-29T04:40Z"
 }
