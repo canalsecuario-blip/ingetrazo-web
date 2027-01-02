@@ -11,7 +11,7 @@
     "596184155": {
       "release": "v0.5.5",
       "nombre": "IngeTrazo-0.5.5-macos-arm64.dmg",
-      "descargas": 265
+      "descargas": 266
     },
     "596205929": {
       "release": "v0.5.5",
@@ -1001,7 +1001,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2251
+      "descargas": 2262
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1106,7 +1106,7 @@
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 510
+      "descargas": 512
     },
     "901757826": {
       "release": "v0.6.6",
@@ -1116,27 +1116,27 @@
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 913
+      "descargas": 917
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 972
+      "descargas": 983
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 216
+      "descargas": 218
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 8539
+      "descargas": 8600
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1872
+      "descargas": 1895
     },
     "901699517": {
       "release": "v0.6.6",
@@ -1146,7 +1146,7 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 283
+      "descargas": 284
     },
     "901939236": {
       "release": "v0.6.6",
@@ -1156,11 +1156,11 @@
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 1425
+      "descargas": 1440
     }
   },
   "retiradas": 7659,
-  "publicadas": 173591,
-  "total": 181250,
-  "actualizado": "2027-01-01T19:57Z"
+  "publicadas": 173722,
+  "total": 181381,
+  "actualizado": "2027-01-02T01:14Z"
 }
